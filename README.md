@@ -54,7 +54,7 @@ I'm a Full Stack Developer with a passion for building secure, scalable systems 
 ## 📫 Get in touch
 - 📧 rahulramesh26@yahoo.com  
 - 🌐 [Portfolio](https://rahul-r-portfolio.netlify.app)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/rahul-r-77a4b4167)
+- 💼 [LinkedIn](https://www.linkedin.com/in/rahul2605)
 
 ---
 
