@@ -1,68 +1,40 @@
- 
-# 👋 Hi there, I'm Rahul Ramesh   ![Codewars](https://www.codewars.com/users/Rahul-Devloper/badges/large)
-![Visitor Badge](https://komarev.com/ghpvc/?username=Rahul-Devloper)
+## Hi, I'm Rahul 👋
 
-I'm a Full Stack Developer with a passion for building secure, scalable systems and modern web applications. I enjoy experimenting with AI-powered development tools like GitHub Copilot and Cursor, and I’m always on a learning spree — whether it's cloud infrastructure, cybersecurity, or new dev frameworks.
+Full Stack Developer based in Chennai, with 4 years of experience building production web apps in **React, Node.js and TypeScript**. Recently I've been shipping **AI features**: LLM integrations, streaming chat and RAG.
 
-- 🔧 Building with Node.js, TypeScript, Python, and PostgreSQL
-- 🌐 Deploying apps on AWS, Vercel, and Netlify with CI/CD pipelines
-- 🧠 Actively learning cybersecurity and scaling systems
-- 🤖 Exploring AI-assisted coding and machine learning foundations
+📍 Chennai, India · open to full-stack roles (remote or Bengaluru/Chennai) · MSc Web & Mobile Development (Distinction), Northumbria University
 
 ---
 
-## 🛠️ Tech Stack
+### 💼 Recent work
 
-### 👨‍💻 Languages
-[![TypeScript](https://img.shields.io/badge/-TypeScript-fff?&logo=typescript&logoColor=3178C6)](https://github.com/Rahul-Devloper)
-[![JavaScript](https://img.shields.io/badge/-JavaScript-fff?&logo=JavaScript&logoColor=F7DF1E)](https://github.com/Rahul-Devloper)
-[![Python](https://img.shields.io/badge/-Python-fff?&logo=python&logoColor=3776AB)](https://github.com/Rahul-Devloper)
-[![SQL](https://img.shields.io/badge/-SQL-fff?&logo=postgresql&logoColor=336791)](https://github.com/Rahul-Devloper)
-
-### 🔧 Technologies & Frameworks
-![Node.js](https://img.shields.io/badge/-Node.js-fff?&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-fff?&logo=express)
-![React](https://img.shields.io/badge/-React-fff?&logo=react)
-![Next.js](https://img.shields.io/badge/-Next.js-fff?&logo=next.js)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-fff?&logo=tailwind-css)
-![Material UI](https://img.shields.io/badge/-Material_UI-fff?&logo=mui)
-![MongoDB](https://img.shields.io/badge/-MongoDB-fff?&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-fff?&logo=postgresql)
-![Firebase](https://img.shields.io/badge/-Firebase-fff?&logo=firebase)
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/-AWS-fff?&logo=amazon-aws&logoColor=232F3E)
-![Docker](https://img.shields.io/badge/-Docker-fff?&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-fff?&logo=github-actions)
-![Vercel](https://img.shields.io/badge/-Vercel-fff?&logo=vercel)
-![Netlify](https://img.shields.io/badge/-Netlify-fff?&logo=netlify)
-
-### 🔐 Security & Monitoring
-![JWT](https://img.shields.io/badge/-JWT-fff?&logo=json-web-tokens)
-![OAuth2](https://img.shields.io/badge/-OAuth2-fff?&logo=openid)
-![Kibana](https://img.shields.io/badge/-Kibana-fff?&logo=elastic)
-![Kali Linux](https://img.shields.io/badge/-Kali_Linux-fff?&logo=linux&logoColor=blue)
-
-### 🧪 Testing & Tooling
-![Jest](https://img.shields.io/badge/-Jest-fff?&logo=jest)
-![Postman](https://img.shields.io/badge/-Postman-fff?&logo=postman)
-![Chrome DevTools](https://img.shields.io/badge/-Chrome_DevTools-fff?&logo=google-chrome)
-![Git](https://img.shields.io/badge/-Git-fff?&logo=git)
+- **Copilotly** (contract, 2025–26): built a cross-browser AI assistant extension (React 18, TypeScript, Manifest V3) and an **SSE-streamed multi-provider LLM chat** (OpenAI, Claude, Gemini, DeepSeek, Groq, Mistral) behind a provider-agnostic Node.js/Express gateway. Also built JWT auth with Google/Apple sign-in and Stripe billing, tested with Jest + Supertest.
+- **Conferbot** (contract, 2025): built a drag-and-drop **chatbot flow builder** (ReactFlow, Zustand) and its execution engine for 150+ users, with omnichannel messaging across **8 channels** over Socket.IO + Redis.
+- **Rezolve.AI** (2021–23): built Teams/Slack bot integrations on a microservices platform serving 100+ enterprise clients. Designed an API Hub (ServiceNow, Jira, Zendesk) that cut client onboarding from weeks to under 24 hours.
 
 ---
 
-## 📫 Get in touch
-- 📧 rahulramesh26@yahoo.com  
-- 🌐 [Portfolio](https://rahul-r-portfolio.netlify.app)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/rahul2605)
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Job Hunt Autopilot**](https://github.com/Rahul-Devloper/job-hunt-autopilot) · [live](https://job-hunt-autopilot.vercel.app) | Full-stack SaaS that automates the job search: a Chrome extension captures LinkedIn jobs, finds contacts and sends emails, with an analytics dashboard and "Ask JHA" RAG search (pgvector) | Next.js, TypeScript, Supabase/Postgres, Chrome MV3 |
+| [**Career Intel**](https://github.com/Rahul-Devloper/career-intel) | Ask questions about your resume vs. job postings and get answers where every claim is cited back to its source. Includes PII redaction, a retrieval debug panel and a 15-case eval suite | Next.js, TypeScript, Postgres + pgvector, Gemini, Docker |
+| [**MedTrust**](https://github.com/Rahul-Devloper/MedTrust) · [live](https://med-trust-client.vercel.app) | Doctor-review platform built to block fake reviews: JWT access/refresh tokens, role-based access, email activation, OTP reset (MSc capstone) | React, Node.js, Express, MongoDB |
+| [**Brain Tumor Detection API**](https://github.com/Rahul-Devloper/brainTumorDetection) · [live](https://braintumordetection-clox.onrender.com) | CNN that classifies brain MRI scans (~94–95% validation accuracy), served through a Flask REST API | Python, TensorFlow, Flask, Docker |
 
 ---
 
-Thanks for visiting! ✨
+### 🛠️ What I work with
 
- 
+**Frontend:** React, Next.js, TypeScript, Redux, Zustand, ReactFlow, Tailwind CSS, Material UI
+**Backend:** Node.js, Express, REST, Socket.IO, SSE, JWT/OAuth2, Flask
+**Data:** PostgreSQL, Supabase, pgvector, MongoDB, Redis
+**AI:** LLM APIs (OpenAI, Claude, Gemini), RAG, embeddings
+**Shipping:** Docker, Jenkins CI/CD, Kubernetes (at Conferbot), Vercel, Netlify, Jest
 
-<!---
-Rahul-Devloper/Rahul-Devloper is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### 📫 Contact
+
+[Portfolio](https://rahul-r-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/rahul-r-fullstack) · rahulramesh26@yahoo.com
