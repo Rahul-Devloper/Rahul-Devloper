@@ -27,11 +27,11 @@ Full Stack Developer based in Chennai, with 4 years of experience building produ
 
 ### 🛠️ What I work with
 
-**Frontend:** React, Next.js, TypeScript, Redux, Zustand, ReactFlow, Tailwind CSS, Material UI
-**Backend:** Node.js, Express, REST, Socket.IO, SSE, JWT/OAuth2, Flask
-**Data:** PostgreSQL, Supabase, pgvector, MongoDB, Redis
-**AI:** LLM APIs (OpenAI, Claude, Gemini), RAG, embeddings
-**Shipping:** Docker, Jenkins CI/CD, Kubernetes (at Conferbot), Vercel, Netlify, Jest
+- **Frontend:** React, Next.js, TypeScript, Redux, Zustand, ReactFlow, Tailwind CSS, Material UI
+- **Backend:** Node.js, Express, REST, Socket.IO, SSE, JWT/OAuth2, Flask
+- **Data:** PostgreSQL, Supabase, pgvector, MongoDB, Redis
+- **AI:** LLM APIs (OpenAI, Claude, Gemini), RAG, embeddings
+- **Shipping:** Docker, Jenkins CI/CD, Kubernetes (at Conferbot), Vercel, Netlify, Jest
 
 ---
 
