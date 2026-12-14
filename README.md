@@ -21,7 +21,7 @@ Full Stack Developer based in Chennai, with 4 years of experience building produ
 | [**Job Hunt Autopilot**](https://github.com/Rahul-Devloper/job-hunt-autopilot) · [live](https://job-hunt-autopilot.vercel.app) | Full-stack SaaS that automates the job search: a Chrome extension captures LinkedIn jobs, finds contacts and sends emails, with an analytics dashboard and "Ask JHA" RAG search (pgvector) | Next.js, TypeScript, Supabase/Postgres, Chrome MV3 |
 | [**Career Intel**](https://github.com/Rahul-Devloper/career-intel) | Ask questions about your resume vs. job postings and get answers where every claim is cited back to its source. Includes PII redaction, a retrieval debug panel and a 15-case eval suite | Next.js, TypeScript, Postgres + pgvector, Gemini, Docker |
 | [**MedTrust**](https://github.com/Rahul-Devloper/MedTrust) · [live](https://med-trust-client.vercel.app) | Doctor-review platform built to block fake reviews: JWT access/refresh tokens, role-based access, email activation, OTP reset (MSc capstone) | React, Node.js, Express, MongoDB |
-| [**Brain Tumor Detection API**](https://github.com/Rahul-Devloper/brainTumorDetection) · [live](https://braintumordetection-clox.onrender.com) | CNN that classifies brain MRI scans (~94–95% validation accuracy), served through a Flask REST API | Python, TensorFlow, Flask, Docker |
+| [**Brain Tumor Detection API**](https://github.com/Rahul-Devloper/brainTumorDetection) · [live](https://braintumordetection-clox.onrender.com) | CNN that classifies brain MRI scans (~94–95% validation accuracy), served through a Flask REST API. Free hosting: the live demo can take ~1 min to wake up | Python, TensorFlow, Flask, Docker |
 
 ---
 
